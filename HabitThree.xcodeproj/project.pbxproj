@@ -1,0 +1,753 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0FBF39900A5A1FC2E77232C3 /* HabitThreeWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = C92D0B36E1F54CF0CA34D354 /* HabitThreeWidget.swift */; };
+		1BC406B70CA55B81E461A54A /* HabitCore in Frameworks */ = {isa = PBXBuildFile; productRef = DEB4DB8FD528125E359C777C /* HabitCore */; };
+		1EC47ED3C366A4BD89987CC6 /* HabitThreeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 482A94EC0EF17D6404635338 /* HabitThreeApp.swift */; };
+		309461586D4BBA8F2EC6C0F2 /* HabitThreeWatchWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 3D1D6CB84E6BA8C3A74785B7 /* HabitThreeWatchWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		415823A057648F29D92B00EB /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D1A990C4C314ADB4C2E772A /* SettingsView.swift */; };
+		5D2A4102F5FC0989C075C52F /* HabitCore in Frameworks */ = {isa = PBXBuildFile; productRef = EBD36237CA8B6E49089C5244 /* HabitCore */; };
+		602B003EEB5837E6BDEACE57 /* HabitThreeWatchApp.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = BA11B414D93F2929DD5C31D4 /* HabitThreeWatchApp.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		6D9E8B166BCA4299913D9995 /* HabitThreeWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03284B2E7A7E8776AD3921B2 /* HabitThreeWatchApp.swift */; };
+		6EFCCFB5B00441DDFCEC9630 /* HabitCore in Frameworks */ = {isa = PBXBuildFile; productRef = 5D30D3797BD12532EEFBA799 /* HabitCore */; };
+		8917DFC03C22A6707D993ACE /* WatchHabitListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9870F040756077A37888D0D1 /* WatchHabitListView.swift */; };
+		9332FF2BE0FE68CCF23EF730 /* HabitThreeWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = A42CDD9E5E7402DB6E37F155 /* HabitThreeWidgetBundle.swift */; };
+		A4AAB08B4EAE34FA7BD2665C /* HabitThreeWatchWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1DA96ED166AF644FE991B36 /* HabitThreeWatchWidgetBundle.swift */; };
+		AF944A006FE387002F9DE93B /* HabitThreeWatchWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99F908457692C97DED69412B /* HabitThreeWatchWidget.swift */; };
+		B8FD9536138528C6B3455769 /* HabitListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C6D4B4904C262D1C0573E7E /* HabitListView.swift */; };
+		BEC541AC9CED592927FD79B8 /* HabitCore in Frameworks */ = {isa = PBXBuildFile; productRef = 910A4FD9177CCCF73E5F50E8 /* HabitCore */; };
+		E19E908374F41C288143FC8A /* HabitThreeWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = B82ED832CA4E5385EA346806 /* HabitThreeWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		8F846592B93CD65FC5031C68 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2C3AB1ECD2093463D7019E8D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F6402D7EFB760CC9611B386A;
+			remoteInfo = HabitThreeWidgetExtension;
+		};
+		EA3CDD4FE0D33082184CD402 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2C3AB1ECD2093463D7019E8D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5CAD9D47084A344290A29D69;
+			remoteInfo = HabitThreeWatchApp;
+		};
+		FEC0FD3FBC933BAFD2EB6627 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2C3AB1ECD2093463D7019E8D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9F89D2726DD7E3E4F751EC67;
+			remoteInfo = HabitThreeWatchWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		48E738740F0D5CFE7CE143B7 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				309461586D4BBA8F2EC6C0F2 /* HabitThreeWatchWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		661DF082B171099D002C27A1 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				E19E908374F41C288143FC8A /* HabitThreeWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		66275EBD5CD6A25C85DE0C3F /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				602B003EEB5837E6BDEACE57 /* HabitThreeWatchApp.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		03284B2E7A7E8776AD3921B2 /* HabitThreeWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitThreeWatchApp.swift; sourceTree = "<group>"; };
+		216FECDC8969BCA0EA92CC56 /* HabitThree.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = HabitThree.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3D1D6CB84E6BA8C3A74785B7 /* HabitThreeWatchWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = HabitThreeWatchWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		482A94EC0EF17D6404635338 /* HabitThreeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitThreeApp.swift; sourceTree = "<group>"; };
+		5C6D4B4904C262D1C0573E7E /* HabitListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitListView.swift; sourceTree = "<group>"; };
+		6D1A990C4C314ADB4C2E772A /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		98589AE592CFA146899F8ACC /* HabitCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = HabitCore; path = HabitCore; sourceTree = SOURCE_ROOT; };
+		9870F040756077A37888D0D1 /* WatchHabitListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchHabitListView.swift; sourceTree = "<group>"; };
+		99F908457692C97DED69412B /* HabitThreeWatchWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitThreeWatchWidget.swift; sourceTree = "<group>"; };
+		A42CDD9E5E7402DB6E37F155 /* HabitThreeWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitThreeWidgetBundle.swift; sourceTree = "<group>"; };
+		B82ED832CA4E5385EA346806 /* HabitThreeWidgetExtension.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = HabitThreeWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		BA11B414D93F2929DD5C31D4 /* HabitThreeWatchApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HabitThreeWatchApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C92D0B36E1F54CF0CA34D354 /* HabitThreeWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitThreeWidget.swift; sourceTree = "<group>"; };
+		E1DA96ED166AF644FE991B36 /* HabitThreeWatchWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitThreeWatchWidgetBundle.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6DEC4162164CC3ACCBB3BBC3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BEC541AC9CED592927FD79B8 /* HabitCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B10A81478DC18D0FDDC00251 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5D2A4102F5FC0989C075C52F /* HabitCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BA035D56A34CFFE1EB644691 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1BC406B70CA55B81E461A54A /* HabitCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CF65B34D705F1A95DA2180FA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6EFCCFB5B00441DDFCEC9630 /* HabitCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0A6868A5EEE0E62A872B9E01 = {
+			isa = PBXGroup;
+			children = (
+				249BF8C560F26A25774BFF98 /* Packages */,
+				439C4D88EA6FAECEC6FE4FBB /* Sources */,
+				F9BACFE68B6BDC1B8F2AE43C /* Sources */,
+				BBCF2B393777B1013EC277AC /* Sources */,
+				31E80FA25FFB3233E4ACF042 /* Sources */,
+				49EFD6634FE686B15AC35AE7 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		249BF8C560F26A25774BFF98 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				98589AE592CFA146899F8ACC /* HabitCore */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		31E80FA25FFB3233E4ACF042 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				C92D0B36E1F54CF0CA34D354 /* HabitThreeWidget.swift */,
+				A42CDD9E5E7402DB6E37F155 /* HabitThreeWidgetBundle.swift */,
+			);
+			name = Sources;
+			path = HabitThreeWidgetExtension/Sources;
+			sourceTree = "<group>";
+		};
+		439C4D88EA6FAECEC6FE4FBB /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				5C6D4B4904C262D1C0573E7E /* HabitListView.swift */,
+				482A94EC0EF17D6404635338 /* HabitThreeApp.swift */,
+				6D1A990C4C314ADB4C2E772A /* SettingsView.swift */,
+			);
+			name = Sources;
+			path = HabitThreeApp/Sources;
+			sourceTree = "<group>";
+		};
+		49EFD6634FE686B15AC35AE7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				216FECDC8969BCA0EA92CC56 /* HabitThree.app */,
+				BA11B414D93F2929DD5C31D4 /* HabitThreeWatchApp.app */,
+				3D1D6CB84E6BA8C3A74785B7 /* HabitThreeWatchWidgetExtension.appex */,
+				B82ED832CA4E5385EA346806 /* HabitThreeWidgetExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BBCF2B393777B1013EC277AC /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				99F908457692C97DED69412B /* HabitThreeWatchWidget.swift */,
+				E1DA96ED166AF644FE991B36 /* HabitThreeWatchWidgetBundle.swift */,
+			);
+			name = Sources;
+			path = HabitThreeWatchWidgetExtension/Sources;
+			sourceTree = "<group>";
+		};
+		F9BACFE68B6BDC1B8F2AE43C /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				03284B2E7A7E8776AD3921B2 /* HabitThreeWatchApp.swift */,
+				9870F040756077A37888D0D1 /* WatchHabitListView.swift */,
+			);
+			name = Sources;
+			path = HabitThreeWatchApp/Sources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0734E7AB4FB8369113704828 /* HabitThree */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2D4358FFF48016FDAF2B257F /* Build configuration list for PBXNativeTarget "HabitThree" */;
+			buildPhases = (
+				6E28ACAA0EE4C6DAC9CDC548 /* Sources */,
+				BA035D56A34CFFE1EB644691 /* Frameworks */,
+				661DF082B171099D002C27A1 /* Embed Foundation Extensions */,
+				66275EBD5CD6A25C85DE0C3F /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C36685932B0301F5723D9E33 /* PBXTargetDependency */,
+				C22AA5980EBB5000B5CA7E7A /* PBXTargetDependency */,
+			);
+			name = HabitThree;
+			packageProductDependencies = (
+				DEB4DB8FD528125E359C777C /* HabitCore */,
+			);
+			productName = HabitThree;
+			productReference = 216FECDC8969BCA0EA92CC56 /* HabitThree.app */;
+			productType = "com.apple.product-type.application";
+		};
+		5CAD9D47084A344290A29D69 /* HabitThreeWatchApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3F1A27937849A18C9DF4EDC0 /* Build configuration list for PBXNativeTarget "HabitThreeWatchApp" */;
+			buildPhases = (
+				2146E5C4C1F7753E0E1D262B /* Sources */,
+				CF65B34D705F1A95DA2180FA /* Frameworks */,
+				48E738740F0D5CFE7CE143B7 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2860F160EAF097EE0457A7C7 /* PBXTargetDependency */,
+			);
+			name = HabitThreeWatchApp;
+			packageProductDependencies = (
+				5D30D3797BD12532EEFBA799 /* HabitCore */,
+			);
+			productName = HabitThreeWatchApp;
+			productReference = BA11B414D93F2929DD5C31D4 /* HabitThreeWatchApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		9F89D2726DD7E3E4F751EC67 /* HabitThreeWatchWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3230B36BBD6362856FB340ED /* Build configuration list for PBXNativeTarget "HabitThreeWatchWidgetExtension" */;
+			buildPhases = (
+				207FECF652DF99D990A539C6 /* Sources */,
+				6DEC4162164CC3ACCBB3BBC3 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HabitThreeWatchWidgetExtension;
+			packageProductDependencies = (
+				910A4FD9177CCCF73E5F50E8 /* HabitCore */,
+			);
+			productName = HabitThreeWatchWidgetExtension;
+			productReference = 3D1D6CB84E6BA8C3A74785B7 /* HabitThreeWatchWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		F6402D7EFB760CC9611B386A /* HabitThreeWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C196C30E6E8AA15F49511C6F /* Build configuration list for PBXNativeTarget "HabitThreeWidgetExtension" */;
+			buildPhases = (
+				546EAAD892ED17E99ECBB3DF /* Sources */,
+				B10A81478DC18D0FDDC00251 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HabitThreeWidgetExtension;
+			packageProductDependencies = (
+				EBD36237CA8B6E49089C5244 /* HabitCore */,
+			);
+			productName = HabitThreeWidgetExtension;
+			productReference = B82ED832CA4E5385EA346806 /* HabitThreeWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2C3AB1ECD2093463D7019E8D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					0734E7AB4FB8369113704828 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					5CAD9D47084A344290A29D69 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					9F89D2726DD7E3E4F751EC67 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					F6402D7EFB760CC9611B386A = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 48EA4D75175FF8BE1D6EB739 /* Build configuration list for PBXProject "HabitThree" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 0A6868A5EEE0E62A872B9E01;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				CBD978105DE109A04D06B3BF /* XCLocalSwiftPackageReference "HabitCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0734E7AB4FB8369113704828 /* HabitThree */,
+				5CAD9D47084A344290A29D69 /* HabitThreeWatchApp */,
+				9F89D2726DD7E3E4F751EC67 /* HabitThreeWatchWidgetExtension */,
+				F6402D7EFB760CC9611B386A /* HabitThreeWidgetExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		207FECF652DF99D990A539C6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AF944A006FE387002F9DE93B /* HabitThreeWatchWidget.swift in Sources */,
+				A4AAB08B4EAE34FA7BD2665C /* HabitThreeWatchWidgetBundle.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2146E5C4C1F7753E0E1D262B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6D9E8B166BCA4299913D9995 /* HabitThreeWatchApp.swift in Sources */,
+				8917DFC03C22A6707D993ACE /* WatchHabitListView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		546EAAD892ED17E99ECBB3DF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0FBF39900A5A1FC2E77232C3 /* HabitThreeWidget.swift in Sources */,
+				9332FF2BE0FE68CCF23EF730 /* HabitThreeWidgetBundle.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6E28ACAA0EE4C6DAC9CDC548 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B8FD9536138528C6B3455769 /* HabitListView.swift in Sources */,
+				1EC47ED3C366A4BD89987CC6 /* HabitThreeApp.swift in Sources */,
+				415823A057648F29D92B00EB /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2860F160EAF097EE0457A7C7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9F89D2726DD7E3E4F751EC67 /* HabitThreeWatchWidgetExtension */;
+			targetProxy = FEC0FD3FBC933BAFD2EB6627 /* PBXContainerItemProxy */;
+		};
+		C22AA5980EBB5000B5CA7E7A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F6402D7EFB760CC9611B386A /* HabitThreeWidgetExtension */;
+			targetProxy = 8F846592B93CD65FC5031C68 /* PBXContainerItemProxy */;
+		};
+		C36685932B0301F5723D9E33 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 5CAD9D47084A344290A29D69 /* HabitThreeWatchApp */;
+			targetProxy = EA3CDD4FE0D33082184CD402 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		192760DFD0E86984372ABC5E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = HabitThreeWatchWidgetExtension/Info.plist;
+				INFOPLIST_KEY_NSExtensionPointIdentifier = "com.apple.widgetkit-extension";
+				INFOPLIST_KEY_NSExtensionPrincipalClass = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.habitthree.watch.widget;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+		275495FAF7EAA5D6EF3D0B31 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = HabitThreeWatchApp/HabitThreeWatch.entitlements;
+				INFOPLIST_FILE = HabitThreeWatchApp/Info.plist;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.habitthree.app;
+				PRODUCT_BUNDLE_IDENTIFIER = com.habitthree.watch;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+		27BB8AFEB31C4DED8D01759E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				WATCHOS_DEPLOYMENT_TARGET = 11.0;
+			};
+			name = Debug;
+		};
+		2CE4142634FE5199071AEB98 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = HabitThreeApp/HabitThree.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = HabitThreeApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.habitthree.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		352F52054546E4FC7D24E901 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = HabitThreeWatchApp/HabitThreeWatch.entitlements;
+				INFOPLIST_FILE = HabitThreeWatchApp/Info.plist;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.habitthree.app;
+				PRODUCT_BUNDLE_IDENTIFIER = com.habitthree.watch;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+		4F8A3E3FA1CA6718009A76EA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = HabitThreeWidgetExtension/HabitThreeWidget.entitlements;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = HabitThreeWidgetExtension/Info.plist;
+				INFOPLIST_KEY_NSExtensionPointIdentifier = "com.apple.widgetkit-extension";
+				INFOPLIST_KEY_NSExtensionPrincipalClass = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.habitthree.widget;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		597C25237F0982E71C4D797E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = HabitThreeApp/HabitThree.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = HabitThreeApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.habitthree.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		608C39160E591E474B75BF87 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = HabitThreeWatchWidgetExtension/Info.plist;
+				INFOPLIST_KEY_NSExtensionPointIdentifier = "com.apple.widgetkit-extension";
+				INFOPLIST_KEY_NSExtensionPrincipalClass = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.habitthree.watch.widget;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+		7656CC9DDA8E7463503E0B87 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = HabitThreeWidgetExtension/HabitThreeWidget.entitlements;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = HabitThreeWidgetExtension/Info.plist;
+				INFOPLIST_KEY_NSExtensionPointIdentifier = "com.apple.widgetkit-extension";
+				INFOPLIST_KEY_NSExtensionPrincipalClass = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.habitthree.widget;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		78B7DD269CE59248F6C5A5FE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+				WATCHOS_DEPLOYMENT_TARGET = 11.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2D4358FFF48016FDAF2B257F /* Build configuration list for PBXNativeTarget "HabitThree" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2CE4142634FE5199071AEB98 /* Debug */,
+				597C25237F0982E71C4D797E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		3230B36BBD6362856FB340ED /* Build configuration list for PBXNativeTarget "HabitThreeWatchWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				608C39160E591E474B75BF87 /* Debug */,
+				192760DFD0E86984372ABC5E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		3F1A27937849A18C9DF4EDC0 /* Build configuration list for PBXNativeTarget "HabitThreeWatchApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				352F52054546E4FC7D24E901 /* Debug */,
+				275495FAF7EAA5D6EF3D0B31 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		48EA4D75175FF8BE1D6EB739 /* Build configuration list for PBXProject "HabitThree" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				27BB8AFEB31C4DED8D01759E /* Debug */,
+				78B7DD269CE59248F6C5A5FE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C196C30E6E8AA15F49511C6F /* Build configuration list for PBXNativeTarget "HabitThreeWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4F8A3E3FA1CA6718009A76EA /* Debug */,
+				7656CC9DDA8E7463503E0B87 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		CBD978105DE109A04D06B3BF /* XCLocalSwiftPackageReference "HabitCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = HabitCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		5D30D3797BD12532EEFBA799 /* HabitCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = HabitCore;
+		};
+		910A4FD9177CCCF73E5F50E8 /* HabitCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = HabitCore;
+		};
+		DEB4DB8FD528125E359C777C /* HabitCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = HabitCore;
+		};
+		EBD36237CA8B6E49089C5244 /* HabitCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = HabitCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 2C3AB1ECD2093463D7019E8D /* Project object */;
+}

@@ -1,0 +1,9 @@
+Target dependency graph (4 targets)
+Target 'HabitThreeWatchApp' in project 'HabitThree'
+➜ Explicit dependency on target 'HabitThreeWatchWidgetExtension' in project 'HabitThree'
+➜ Explicit dependency on target 'HabitCore' in project 'HabitCore'
+Target 'HabitThreeWatchWidgetExtension' in project 'HabitThree'
+➜ Explicit dependency on target 'HabitCore' in project 'HabitCore'
+Target 'HabitCore' in project 'HabitCore'
+➜ Explicit dependency on target 'HabitCore' in project 'HabitCore'
+Target 'HabitCore' in project 'HabitCore' (no dependencies)

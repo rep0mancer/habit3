@@ -1,0 +1,12 @@
+{
+  "/Users/andreas/Documents/habits_three/HabitCore/Sources/HabitCore/Freemium/HabitFreemiumGate.swift" : {
+    "abi-baseline-json" : "/Users/andreas/Documents/habits_three/HabitCore/build/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/HabitCore.abi.json",
+    "const-values" : "/Users/andreas/Documents/habits_three/HabitCore/build/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/HabitCore-primary.swiftconstvalues",
+    "dependencies" : "/Users/andreas/Documents/habits_three/HabitCore/build/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/HabitCore-primary.d",
+    "diagnostics" : "/Users/andreas/Documents/habits_three/HabitCore/build/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/HabitCore-primary.dia",
+    "objc-header" : "/Users/andreas/Documents/habits_three/HabitCore/build/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/HabitCore-Swift.h",
+    "swiftdoc" : "/Users/andreas/Documents/habits_three/HabitCore/build/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/HabitCore.swiftdoc",
+    "swiftmodule" : "/Users/andreas/Documents/habits_three/HabitCore/build/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/HabitCore.swiftmodule",
+    "swiftsourceinfo" : "/Users/andreas/Documents/habits_three/HabitCore/build/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/HabitCore.swiftsourceinfo"
+  }
+}

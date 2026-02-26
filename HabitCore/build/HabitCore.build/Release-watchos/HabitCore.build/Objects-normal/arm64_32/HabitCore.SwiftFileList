@@ -1,0 +1,11 @@
+/Users/andreas/Documents/habits_three/HabitCore/Sources/HabitCore/Freemium/HabitFreemiumGate.swift
+/Users/andreas/Documents/habits_three/HabitCore/Sources/HabitCore/Intents/ToggleHabitIntent.swift
+/Users/andreas/Documents/habits_three/HabitCore/Sources/HabitCore/Models/Habit.swift
+/Users/andreas/Documents/habits_three/HabitCore/Sources/HabitCore/Persistence/HabitModelContainer.swift
+/Users/andreas/Documents/habits_three/HabitCore/Sources/HabitCore/Shared/HabitIdentifiers.swift
+/Users/andreas/Documents/habits_three/HabitCore/Sources/HabitCore/Store/StoreManager.swift
+/Users/andreas/Documents/habits_three/HabitCore/Sources/HabitCore/Sync/HabitSyncApplier.swift
+/Users/andreas/Documents/habits_three/HabitCore/Sources/HabitCore/Sync/HabitSyncPayload.swift
+/Users/andreas/Documents/habits_three/HabitCore/Sources/HabitCore/Sync/WatchSyncManager.swift
+/Users/andreas/Documents/habits_three/HabitCore/Sources/HabitCore/UI/Color+Hex.swift
+/Users/andreas/Documents/habits_three/HabitCore/Sources/HabitCore/UI/HabitGlassCardModifier.swift

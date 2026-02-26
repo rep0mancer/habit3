@@ -1,0 +1,4 @@
+module HabitCore {
+header "HabitCore-Swift.h"
+export *
+}

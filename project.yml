@@ -1,0 +1,115 @@
+name: HabitThree
+options:
+  minimumXcodeGenVersion: 2.44.0
+  deploymentTarget:
+    iOS: "18.0"
+    watchOS: "11.0"
+settings:
+  base:
+    PRODUCT_NAME: "$(TARGET_NAME)"
+    SWIFT_VERSION: 6.0
+    CURRENT_PROJECT_VERSION: 1
+    MARKETING_VERSION: 1.0
+    DEVELOPMENT_TEAM: ""
+    CODE_SIGN_STYLE: Automatic
+packages:
+  HabitCore:
+    path: HabitCore
+targets:
+  HabitThree:
+    type: application
+    platform: iOS
+    info:
+      path: HabitThreeApp/Info.plist
+    entitlements:
+      path: HabitThreeApp/HabitThree.entitlements
+    sources:
+      - HabitThreeApp/Sources
+    resources:
+      - HabitThreeApp/Resources
+    dependencies:
+      - package: HabitCore
+        product: HabitCore
+      - target: HabitThreeWatchApp
+        embed: true
+      - target: HabitThreeWidgetExtension
+        embed: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.habitthree.app
+        TARGETED_DEVICE_FAMILY: 1,2
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+
+  HabitThreeWatchApp:
+    type: application
+    platform: watchOS
+    info:
+      path: HabitThreeWatchApp/Info.plist
+    entitlements:
+      path: HabitThreeWatchApp/HabitThreeWatch.entitlements
+    sources:
+      - HabitThreeWatchApp/Sources
+    resources:
+      - HabitThreeWatchApp/Resources
+    dependencies:
+      - package: HabitCore
+        product: HabitCore
+      - target: HabitThreeWatchWidgetExtension
+        embed: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.habitthree.watch
+        INFOPLIST_KEY_WKCompanionAppBundleIdentifier: com.habitthree.app
+
+  HabitThreeWidgetExtension:
+    type: app-extension
+    platform: iOS
+    info:
+      path: HabitThreeWidgetExtension/Info.plist
+    entitlements:
+      path: HabitThreeWidgetExtension/HabitThreeWidget.entitlements
+    sources:
+      - HabitThreeWidgetExtension/Sources
+    resources:
+      - HabitThreeWidgetExtension/Resources
+    dependencies:
+      - package: HabitCore
+        product: HabitCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.habitthree.widget
+        INFOPLIST_KEY_NSExtensionPointIdentifier: com.apple.widgetkit-extension
+        INFOPLIST_KEY_NSExtensionPrincipalClass: ""
+        GENERATE_INFOPLIST_FILE: NO
+
+  HabitThreeWatchWidgetExtension:
+    type: app-extension
+    platform: watchOS
+    info:
+      path: HabitThreeWatchWidgetExtension/Info.plist
+    sources:
+      - HabitThreeWatchWidgetExtension/Sources
+    resources:
+      - HabitThreeWatchWidgetExtension/Resources
+    dependencies:
+      - package: HabitCore
+        product: HabitCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.habitthree.watch.widget
+        INFOPLIST_KEY_NSExtensionPointIdentifier: com.apple.widgetkit-extension
+        INFOPLIST_KEY_NSExtensionPrincipalClass: ""
+        GENERATE_INFOPLIST_FILE: NO
+
+schemes:
+  HabitThree:
+    build:
+      targets:
+        HabitThree: all
+        HabitThreeWatchApp: all
+        HabitThreeWidgetExtension: all
+        HabitThreeWatchWidgetExtension: all
+    run:
+      config: Debug
+    archive:
+      config: Release

@@ -1,0 +1,66 @@
+{
+  "" : {
+    "const-values" : "/Users/andreas/Documents/habits_three/HabitCore/build/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/HabitCore-primary.swiftconstvalues",
+    "dependencies" : "/Users/andreas/Documents/habits_three/HabitCore/build/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/HabitCore-primary.d",
+    "diagnostics" : "/Users/andreas/Documents/habits_three/HabitCore/build/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/HabitCore-primary.dia",
+    "emit-module-dependencies" : "/Users/andreas/Documents/habits_three/HabitCore/build/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/HabitCore-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/andreas/Documents/habits_three/HabitCore/build/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/HabitCore-primary-emit-module.dia",
+    "pch" : "/Users/andreas/Documents/habits_three/HabitCore/build/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/HabitCore-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/andreas/Documents/habits_three/HabitCore/build/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/HabitCore-primary.swiftdeps"
+  },
+  "/Users/andreas/Documents/habits_three/HabitCore/Sources/HabitCore/Freemium/HabitFreemiumGate.swift" : {
+    "index-unit-output-path" : "/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/HabitFreemiumGate.o",
+    "llvm-bc" : "/Users/andreas/Documents/habits_three/HabitCore/build/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/HabitFreemiumGate.bc",
+    "object" : "/Users/andreas/Documents/habits_three/HabitCore/build/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/HabitFreemiumGate.o"
+  },
+  "/Users/andreas/Documents/habits_three/HabitCore/Sources/HabitCore/Intents/ToggleHabitIntent.swift" : {
+    "index-unit-output-path" : "/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/ToggleHabitIntent.o",
+    "llvm-bc" : "/Users/andreas/Documents/habits_three/HabitCore/build/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/ToggleHabitIntent.bc",
+    "object" : "/Users/andreas/Documents/habits_three/HabitCore/build/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/ToggleHabitIntent.o"
+  },
+  "/Users/andreas/Documents/habits_three/HabitCore/Sources/HabitCore/Models/Habit.swift" : {
+    "index-unit-output-path" : "/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/Habit.o",
+    "llvm-bc" : "/Users/andreas/Documents/habits_three/HabitCore/build/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/Habit.bc",
+    "object" : "/Users/andreas/Documents/habits_three/HabitCore/build/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/Habit.o"
+  },
+  "/Users/andreas/Documents/habits_three/HabitCore/Sources/HabitCore/Persistence/HabitModelContainer.swift" : {
+    "index-unit-output-path" : "/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/HabitModelContainer.o",
+    "llvm-bc" : "/Users/andreas/Documents/habits_three/HabitCore/build/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/HabitModelContainer.bc",
+    "object" : "/Users/andreas/Documents/habits_three/HabitCore/build/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/HabitModelContainer.o"
+  },
+  "/Users/andreas/Documents/habits_three/HabitCore/Sources/HabitCore/Shared/HabitIdentifiers.swift" : {
+    "index-unit-output-path" : "/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/HabitIdentifiers.o",
+    "llvm-bc" : "/Users/andreas/Documents/habits_three/HabitCore/build/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/HabitIdentifiers.bc",
+    "object" : "/Users/andreas/Documents/habits_three/HabitCore/build/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/HabitIdentifiers.o"
+  },
+  "/Users/andreas/Documents/habits_three/HabitCore/Sources/HabitCore/Store/StoreManager.swift" : {
+    "index-unit-output-path" : "/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/StoreManager.o",
+    "llvm-bc" : "/Users/andreas/Documents/habits_three/HabitCore/build/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/StoreManager.bc",
+    "object" : "/Users/andreas/Documents/habits_three/HabitCore/build/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/StoreManager.o"
+  },
+  "/Users/andreas/Documents/habits_three/HabitCore/Sources/HabitCore/Sync/HabitSyncApplier.swift" : {
+    "index-unit-output-path" : "/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/HabitSyncApplier.o",
+    "llvm-bc" : "/Users/andreas/Documents/habits_three/HabitCore/build/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/HabitSyncApplier.bc",
+    "object" : "/Users/andreas/Documents/habits_three/HabitCore/build/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/HabitSyncApplier.o"
+  },
+  "/Users/andreas/Documents/habits_three/HabitCore/Sources/HabitCore/Sync/HabitSyncPayload.swift" : {
+    "index-unit-output-path" : "/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/HabitSyncPayload.o",
+    "llvm-bc" : "/Users/andreas/Documents/habits_three/HabitCore/build/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/HabitSyncPayload.bc",
+    "object" : "/Users/andreas/Documents/habits_three/HabitCore/build/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/HabitSyncPayload.o"
+  },
+  "/Users/andreas/Documents/habits_three/HabitCore/Sources/HabitCore/Sync/WatchSyncManager.swift" : {
+    "index-unit-output-path" : "/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/WatchSyncManager.o",
+    "llvm-bc" : "/Users/andreas/Documents/habits_three/HabitCore/build/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/WatchSyncManager.bc",
+    "object" : "/Users/andreas/Documents/habits_three/HabitCore/build/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/WatchSyncManager.o"
+  },
+  "/Users/andreas/Documents/habits_three/HabitCore/Sources/HabitCore/UI/Color+Hex.swift" : {
+    "index-unit-output-path" : "/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/Color+Hex.o",
+    "llvm-bc" : "/Users/andreas/Documents/habits_three/HabitCore/build/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/Color+Hex.bc",
+    "object" : "/Users/andreas/Documents/habits_three/HabitCore/build/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/Color+Hex.o"
+  },
+  "/Users/andreas/Documents/habits_three/HabitCore/Sources/HabitCore/UI/HabitGlassCardModifier.swift" : {
+    "index-unit-output-path" : "/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/HabitGlassCardModifier.o",
+    "llvm-bc" : "/Users/andreas/Documents/habits_three/HabitCore/build/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/HabitGlassCardModifier.bc",
+    "object" : "/Users/andreas/Documents/habits_three/HabitCore/build/HabitCore.build/Release-watchos/HabitCore.build/Objects-normal/arm64/HabitGlassCardModifier.o"
+  }
+}
